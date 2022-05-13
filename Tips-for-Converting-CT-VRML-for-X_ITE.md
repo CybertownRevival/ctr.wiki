@@ -36,6 +36,6 @@ PROTO somename [
 
 Some references to stuff on blaxxun.com and uri: stuff needs to be replaced or deleted for stuff to render.
 
-# Gravity in Moving Viewpoints
+## Gravity in Moving Viewpoints
 
 In X_ITE, gravity takes effect during moving Viewpoints. Unsure which behaviour is correct, workaround is a NavigationInfo identical to main one except NONE navigation with routing to hook them up.
